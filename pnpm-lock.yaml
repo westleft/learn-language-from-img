@@ -11,6 +11,9 @@ importers:
       '@types/chrome':
         specifier: ^0.1.1
         version: 0.1.1
+      opencc-js:
+        specifier: ^1.0.5
+        version: 1.0.5
       vue:
         specifier: ^3.5.17
         version: 3.5.17(typescript@5.8.3)
@@ -27,12 +30,18 @@ importers:
       '@types/node':
         specifier: ^24.0.15
         version: 24.0.15
+      '@types/opencc-js':
+        specifier: ^1.0.3
+        version: 1.0.3
       '@vitejs/plugin-vue':
         specifier: ^6.0.0
         version: 6.0.0(vite@7.0.5(@types/node@24.0.15)(yaml@2.8.0))(vue@3.5.17(typescript@5.8.3))
       '@vue/tsconfig':
         specifier: ^0.7.0
         version: 0.7.0(typescript@5.8.3)(vue@3.5.17(typescript@5.8.3))
+      chrome-types:
+        specifier: ^0.1.377
+        version: 0.1.377
       eslint:
         specifier: ^9.31.0
         version: 9.31.0
@@ -615,6 +624,9 @@ packages:
   '@types/node@24.0.15':
     resolution: {integrity: sha512-oaeTSbCef7U/z7rDeJA138xpG3NuKc64/rZ2qmUFkFJmnMsAPaluIifqyWd8hSSMxyP9oie3dLAqYPblag9KgA==}
 
+  '@types/opencc-js@1.0.3':
+    resolution: {integrity: sha512-TENp7YkI2hNlc4dplhivSHj0hU4DORCK56VY7rniaSfA5f87uD3uv+kPIRuH9h64TGv976iVFi4gEHZZtS2y8Q==}
+
   '@types/unist@3.0.3':
     resolution: {integrity: sha512-ko/gIFJRv177XgZsZcBwnqJN5x/Gien8qNOn0D5bQU/zAzVf9Zt3BlcUiLqhV9y4ARk0GbT3tnUiPNgnTXzc/Q==}
 
@@ -922,6 +934,9 @@ packages:
 
   chownr@1.1.4:
     resolution: {integrity: sha512-jJ0bqzaylmJtVnNgzTeSOs8DPavpbYgEr/b0YL8/2GO3xJEhInFmhKMUnEJQjZumK7KXGFhUy89PrsJWlakBVg==}
+
+  chrome-types@0.1.377:
+    resolution: {integrity: sha512-cOS9iXRCtBewHJVBGpe88qA2Xly3p4V5hgxerChVhUVnJIAr6QcIIdP1Ryac5iautq+IeMdu3ZKh2y0rZQR4qw==}
 
   ci-info@4.3.0:
     resolution: {integrity: sha512-l+2bNRMiQgcfILUi33labAZYIWlH1kWDp+ecNo5iisRKrbm0xcRyCww71/YU0Fkw0mAFpz9bJayXPjey6vkmaQ==}
@@ -1802,6 +1817,9 @@ packages:
 
   once@1.4.0:
     resolution: {integrity: sha512-lNaJgI+2Q5URQBkccEKHTQOPaXdUxnZZElQTZY0MFUAuaEqe1E+Nyvgdz/aIyNi6Z9MzO5dv1H8n58/GELp3+w==}
+
+  opencc-js@1.0.5:
+    resolution: {integrity: sha512-LD+1SoNnZdlRwtYTjnQdFrSVCAaYpuDqL5CkmOaHOkKoKh7mFxUicLTRVNLU5C+Jmi1vXQ3QL4jWdgSaa4sKjg==}
 
   optionator@0.9.4:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
@@ -2902,6 +2920,8 @@ snapshots:
     dependencies:
       undici-types: 7.8.0
 
+  '@types/opencc-js@1.0.3': {}
+
   '@types/unist@3.0.3': {}
 
   '@types/whatwg-mimetype@3.0.2':
@@ -3310,6 +3330,8 @@ snapshots:
 
   chownr@1.1.4:
     optional: true
+
+  chrome-types@0.1.377: {}
 
   ci-info@4.3.0: {}
 
@@ -4459,6 +4481,8 @@ snapshots:
     dependencies:
       wrappy: 1.0.2
     optional: true
+
+  opencc-js@1.0.5: {}
 
   optionator@0.9.4:
     dependencies:

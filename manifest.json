@@ -4,7 +4,10 @@
   "version": "0.0.0",
   "manifest_version": 3,
   "default_locale": "en",
-  "permissions": ["cookies", "storage", "tabs"],
+  "permissions": [
+    "activeTab",
+    "contextMenus"
+  ],
   "host_permissions": [
     "<all_urls>"
   ],

@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@types/chrome": "^0.1.1",
+    "opencc-js": "^1.0.5",
     "vue": "^3.5.17"
   },
   "devDependencies": {
@@ -20,8 +21,10 @@
     "@crxjs/vite-plugin": "^2.0.0-beta.18",
     "@rollup/plugin-typescript": "^12.1.4",
     "@types/node": "^24.0.15",
+    "@types/opencc-js": "^1.0.3",
     "@vitejs/plugin-vue": "^6.0.0",
     "@vue/tsconfig": "^0.7.0",
+    "chrome-types": "^0.1.377",
     "eslint": "^9.31.0",
     "tsconfig-paths": "^4.2.0",
     "typescript": "~5.8.3",
